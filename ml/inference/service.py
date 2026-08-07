@@ -6,6 +6,7 @@ on raw telemetry payloads or feature vectors.
 """
 
 from datetime import datetime, timezone
+import gzip
 import json
 import logging
 import pickle
@@ -74,19 +75,27 @@ class MLInferenceService:
 
         # Fallback search if best_model.pkl does not exist directly
         if not model_file.exists():
-            candidates = list(self.saved_models_dir.glob("*.pkl"))
-            if candidates:
-                model_file = candidates[0]
-                logger.warning("best_model.pkl not found. Falling back to %s", model_file.name)
+            gz_candidate = self.saved_models_dir / "best_model.pkl.gz"
+            if gz_candidate.exists():
+                model_file = gz_candidate
             else:
-                logger.error("No trained model pickle files found in %s", self.saved_models_dir)
-                self.is_loaded = False
-                return
+                candidates = list(self.saved_models_dir.glob("*.pkl")) + list(self.saved_models_dir.glob("*.pkl.gz"))
+                if candidates:
+                    model_file = candidates[0]
+                    logger.warning("best_model.pkl not found. Falling back to %s", model_file.name)
+                else:
+                    logger.error("No trained model pickle files found in %s", self.saved_models_dir)
+                    self.is_loaded = False
+                    return
 
-        # Load model pickle
+        # Load model pickle (supports raw .pkl or gzip-compressed .pkl.gz)
         try:
-            with open(model_file, "rb") as fh:
-                self.model = pickle.load(fh)
+            if str(model_file).endswith(".gz"):
+                with gzip.open(model_file, "rb") as fh:
+                    self.model = pickle.load(fh)
+            else:
+                with open(model_file, "rb") as fh:
+                    self.model = pickle.load(fh)
             self.expected_features_count = getattr(self.model, "n_features_in_", 375)
             logger.info("Successfully loaded ML model from %s (Expected features: %d)", model_file, self.expected_features_count)
         except Exception as err:
