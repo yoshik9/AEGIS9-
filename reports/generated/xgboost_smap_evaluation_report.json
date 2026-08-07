@@ -1,0 +1,69 @@
+{
+    "mission": "SMAP",
+    "model": "XGBoost",
+    "accuracy": 0.867821,
+    "precision": 0.489403,
+    "recall": 0.770916,
+    "f1_score": 0.598719,
+    "roc_auc": 0.909797,
+    "confusion_matrix": [
+        [
+            164465,
+            21996
+        ],
+        [
+            6265,
+            21083
+        ]
+    ],
+    "true_negatives": 164465,
+    "false_positives": 21996,
+    "false_negatives": 6265,
+    "true_positives": 21083,
+    "total_test_samples": 213809,
+    "actual_anomalies": 27348,
+    "predicted_anomalies": 43079,
+    "training_time_sec": 4.5102,
+    "inference_time_sec": 0.173059,
+    "throughput_samples_per_sec": 1235471.5,
+    "classification_report_dict": {
+        "Normal": {
+            "precision": 0.9633046330463305,
+            "recall": 0.8820343128053587,
+            "f1-score": 0.9208798653941449,
+            "support": 186461.0
+        },
+        "Anomaly": {
+            "precision": 0.4894031894890782,
+            "recall": 0.7709156062600556,
+            "f1-score": 0.5987192412001079,
+            "support": 27348.0
+        },
+        "accuracy": 0.867821279740329,
+        "macro avg": {
+            "precision": 0.7263539112677043,
+            "recall": 0.8264749595327072,
+            "f1-score": 0.7597995532971265,
+            "support": 213809.0
+        },
+        "weighted avg": {
+            "precision": 0.9026885847115843,
+            "recall": 0.867821279740329,
+            "f1-score": 0.8796727658311774,
+            "support": 213809.0
+        }
+    },
+    "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.96      0.88      0.92    186461\n     Anomaly       0.49      0.77      0.60     27348\n\n    accuracy                           0.87    213809\n   macro avg       0.73      0.83      0.76    213809\nweighted avg       0.90      0.87      0.88    213809\n",
+    "hyperparameters": {
+        "n_estimators": "200",
+        "max_depth": "6",
+        "learning_rate": "0.05",
+        "subsample": "0.8",
+        "colsample_bytree": "0.8",
+        "random_state": "42",
+        "n_jobs": "-1",
+        "eval_metric": "logloss",
+        "use_label_encoder": "False"
+    },
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/xgboost_smap.pkl"
+}

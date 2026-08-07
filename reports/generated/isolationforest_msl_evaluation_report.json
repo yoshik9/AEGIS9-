@@ -1,0 +1,59 @@
+{
+    "mission": "MSL",
+    "model": "IsolationForest",
+    "accuracy": 0.861384,
+    "precision": 0.134604,
+    "recall": 0.058202,
+    "f1_score": 0.081266,
+    "roc_auc": 0.607687,
+    "confusion_matrix": [
+        [
+            63057,
+            2906
+        ],
+        [
+            7314,
+            452
+        ]
+    ],
+    "true_negatives": 63057,
+    "false_positives": 2906,
+    "false_negatives": 7314,
+    "true_positives": 452,
+    "total_test_samples": 73729,
+    "actual_anomalies": 7766,
+    "predicted_anomalies": 3358,
+    "training_time_sec": 0.0,
+    "inference_time_sec": 0.276114,
+    "throughput_samples_per_sec": 267023.8,
+    "classification_report_dict": {
+        "Normal": {
+            "precision": 0.8960651404697958,
+            "recall": 0.9559449994693995,
+            "f1-score": 0.9250370413836607,
+            "support": 65963.0
+        },
+        "Anomaly": {
+            "precision": 0.1346039309112567,
+            "recall": 0.0582024208086531,
+            "f1-score": 0.08126573175116865,
+            "support": 7766.0
+        },
+        "accuracy": 0.8613842585685415,
+        "macro avg": {
+            "precision": 0.5153345356905262,
+            "recall": 0.5070737101390262,
+            "f1-score": 0.5031513865674146,
+            "support": 73729.0
+        },
+        "weighted avg": {
+            "precision": 0.8158591461740422,
+            "recall": 0.8613842585685415,
+            "f1-score": 0.8361611853350783,
+            "support": 73729.0
+        }
+    },
+    "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.90      0.96      0.93     65963\n     Anomaly       0.13      0.06      0.08      7766\n\n    accuracy                           0.86     73729\n   macro avg       0.52      0.51      0.50     73729\nweighted avg       0.82      0.86      0.84     73729\n",
+    "hyperparameters": {},
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/isolation_forest_msl.pkl"
+}

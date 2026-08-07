@@ -1,0 +1,41 @@
+{
+    "mission": "SMAP",
+    "model": "XGBoost",
+    "accuracy": 0.865932,
+    "precision": 0.484705,
+    "recall": 0.762874,
+    "f1_score": 0.592779,
+    "roc_auc": 0.904817,
+    "confusion_matrix": [
+        [
+            98569,
+            13308
+        ],
+        [
+            3891,
+            12518
+        ]
+    ],
+    "true_negatives": 98569,
+    "false_positives": 13308,
+    "false_negatives": 3891,
+    "true_positives": 12518,
+    "total_test_samples": 128286,
+    "actual_anomalies": 16409,
+    "predicted_anomalies": 25826,
+    "training_time_sec": 4.5102,
+    "inference_time_sec": 0.099163,
+    "throughput_samples_per_sec": 1293692.5,
+    "hyperparameters": {
+        "n_estimators": "200",
+        "max_depth": "6",
+        "learning_rate": "0.05",
+        "subsample": "0.8",
+        "colsample_bytree": "0.8",
+        "random_state": "42",
+        "n_jobs": "-1",
+        "eval_metric": "logloss",
+        "use_label_encoder": "False"
+    },
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/xgboost_smap.pkl"
+}

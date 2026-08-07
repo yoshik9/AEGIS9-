@@ -1,0 +1,15 @@
+{
+    "selected_at": "2026-08-03 15:03:07",
+    "model_name": "RandomForest",
+    "mission": "SMAP",
+    "composite_score": 0.822715,
+    "accuracy": 0.936064,
+    "precision": 0.726923,
+    "recall": 0.801082,
+    "f1_score": 0.762203,
+    "roc_auc": 0.942231,
+    "inference_time_sec": 1.963584,
+    "throughput_samples_per_sec": 108887.1,
+    "source_model_file": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_smap.pkl",
+    "best_model_file": "/Users/besthanaveen/AEGIS-Yos/saved_models/best_model.pkl"
+}

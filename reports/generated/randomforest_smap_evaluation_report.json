@@ -1,0 +1,59 @@
+{
+    "mission": "SMAP",
+    "model": "RandomForest",
+    "accuracy": 0.936064,
+    "precision": 0.726923,
+    "recall": 0.801082,
+    "f1_score": 0.762203,
+    "roc_auc": 0.942231,
+    "confusion_matrix": [
+        [
+            178231,
+            8230
+        ],
+        [
+            5440,
+            21908
+        ]
+    ],
+    "true_negatives": 178231,
+    "false_positives": 8230,
+    "false_negatives": 5440,
+    "true_positives": 21908,
+    "total_test_samples": 213809,
+    "actual_anomalies": 27348,
+    "predicted_anomalies": 30138,
+    "training_time_sec": 0.0,
+    "inference_time_sec": 1.963584,
+    "throughput_samples_per_sec": 108887.1,
+    "classification_report_dict": {
+        "Normal": {
+            "precision": 0.9703818240223008,
+            "recall": 0.9558620837601429,
+            "f1-score": 0.9630672300692725,
+            "support": 186461.0
+        },
+        "Anomaly": {
+            "precision": 0.7269228216869069,
+            "recall": 0.8010823460582127,
+            "f1-score": 0.762202971158195,
+            "support": 27348.0
+        },
+        "accuracy": 0.9360644313382505,
+        "macro avg": {
+            "precision": 0.8486523228546039,
+            "recall": 0.8784722149091778,
+            "f1-score": 0.8626351006137338,
+            "support": 213809.0
+        },
+        "weighted avg": {
+            "precision": 0.9392413351005605,
+            "recall": 0.9360644313382505,
+            "f1-score": 0.9373749731825176,
+            "support": 213809.0
+        }
+    },
+    "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.97      0.96      0.96    186461\n     Anomaly       0.73      0.80      0.76     27348\n\n    accuracy                           0.94    213809\n   macro avg       0.85      0.88      0.86    213809\nweighted avg       0.94      0.94      0.94    213809\n",
+    "hyperparameters": {},
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_smap.pkl"
+}

@@ -1,0 +1,753 @@
+[
+  {
+    "timestamp": "2026-08-07T02:56:17.139640+00:00",
+    "telemetry_id": "TEL-MSL-000000-ae0b0d",
+    "prediction": 1,
+    "confidence": 0.5875,
+    "health_score": 49.98,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 0,
+    "anomaly_score": 0.5875,
+    "true_label": 0,
+    "inference_time_ms": 38.808,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.139584+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000000-ae0b0d",
+      "system_status": "Critical",
+      "health_score": 49.98,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5875,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.588)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.171622+00:00",
+    "telemetry_id": "TEL-MSL-000001-b742b9",
+    "prediction": 1,
+    "confidence": 0.5837,
+    "health_score": 50.25,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 1,
+    "anomaly_score": 0.5837,
+    "true_label": 0,
+    "inference_time_ms": 27.277,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.171584+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000001-b742b9",
+      "system_status": "Critical",
+      "health_score": 50.25,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5837,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.584)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.203554+00:00",
+    "telemetry_id": "TEL-MSL-000002-883d09",
+    "prediction": 1,
+    "confidence": 0.5814,
+    "health_score": 50.42,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 2,
+    "anomaly_score": 0.5814,
+    "true_label": 0,
+    "inference_time_ms": 27.473,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.203522+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000002-883d09",
+      "system_status": "Critical",
+      "health_score": 50.42,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5814,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.581)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.234085+00:00",
+    "telemetry_id": "TEL-MSL-000003-870fdf",
+    "prediction": 1,
+    "confidence": 0.5553,
+    "health_score": 52.3,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 3,
+    "anomaly_score": 0.5553,
+    "true_label": 0,
+    "inference_time_ms": 26.481,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.234056+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000003-870fdf",
+      "system_status": "Critical",
+      "health_score": 52.3,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5553,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.555)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.265480+00:00",
+    "telemetry_id": "TEL-MSL-000004-b0284a",
+    "prediction": 1,
+    "confidence": 0.5487,
+    "health_score": 52.78,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 4,
+    "anomaly_score": 0.5487,
+    "true_label": 0,
+    "inference_time_ms": 27.148,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.265449+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000004-b0284a",
+      "system_status": "Critical",
+      "health_score": 52.78,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5487,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.549)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.296450+00:00",
+    "telemetry_id": "TEL-MSL-000005-132e9c",
+    "prediction": 1,
+    "confidence": 0.5299,
+    "health_score": 54.14,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 5,
+    "anomaly_score": 0.5299,
+    "true_label": 0,
+    "inference_time_ms": 26.776,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.296417+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000005-132e9c",
+      "system_status": "Critical",
+      "health_score": 54.14,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5299,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.530)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.326290+00:00",
+    "telemetry_id": "TEL-MSL-000006-1ec698",
+    "prediction": 1,
+    "confidence": 0.5119,
+    "health_score": 55.45,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 6,
+    "anomaly_score": 0.5119,
+    "true_label": 0,
+    "inference_time_ms": 25.632,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.326260+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000006-1ec698",
+      "system_status": "Critical",
+      "health_score": 55.45,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5119,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.512)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.357503+00:00",
+    "telemetry_id": "TEL-MSL-000007-769e5a",
+    "prediction": 1,
+    "confidence": 0.5185,
+    "health_score": 54.97,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 7,
+    "anomaly_score": 0.5185,
+    "true_label": 0,
+    "inference_time_ms": 27.201,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.357469+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000007-769e5a",
+      "system_status": "Critical",
+      "health_score": 54.97,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5185,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.518)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.388715+00:00",
+    "telemetry_id": "TEL-MSL-000008-74e0bb",
+    "prediction": 1,
+    "confidence": 0.5034,
+    "health_score": 56.08,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 8,
+    "anomaly_score": 0.5034,
+    "true_label": 0,
+    "inference_time_ms": 27.003,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.388671+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000008-74e0bb",
+      "system_status": "Critical",
+      "health_score": 56.08,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5034,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.503)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.417773+00:00",
+    "telemetry_id": "TEL-MSL-000009-46300b",
+    "prediction": 0,
+    "confidence": 0.5129,
+    "health_score": 57.27,
+    "severity": "low",
+    "generated_alert": null,
+    "recommendation": [],
+    "mission": "MSL",
+    "record_index": 9,
+    "anomaly_score": 0.4871,
+    "true_label": 0,
+    "inference_time_ms": 24.964,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.417735+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000009-46300b",
+      "system_status": "Warning",
+      "health_score": 57.27,
+      "predicted_fault": "Nominal Operations (No fault detected)",
+      "severity_level": "LOW",
+      "confidence_score": 0.5129,
+      "affected_component": "Payload Instrument Bus",
+      "root_cause": "Subtle telemetry trend variance",
+      "recommended_action": "Inspect abnormal telemetry trend \u2014 Monitor telemetry graphs for escalating variance.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.445273+00:00",
+    "telemetry_id": "TEL-MSL-000010-4ac8c0",
+    "prediction": 1,
+    "confidence": 0.5751,
+    "health_score": 50.87,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 10,
+    "anomaly_score": 0.5751,
+    "true_label": 0,
+    "inference_time_ms": 23.467,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.445240+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000010-4ac8c0",
+      "system_status": "Critical",
+      "health_score": 50.87,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5751,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.575)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.475265+00:00",
+    "telemetry_id": "TEL-MSL-000011-77d99f",
+    "prediction": 1,
+    "confidence": 0.5953,
+    "health_score": 49.41,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 11,
+    "anomaly_score": 0.5953,
+    "true_label": 0,
+    "inference_time_ms": 25.954,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.475235+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000011-77d99f",
+      "system_status": "Critical",
+      "health_score": 49.41,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5953,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.595)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.505085+00:00",
+    "telemetry_id": "TEL-MSL-000012-0ca8c0",
+    "prediction": 1,
+    "confidence": 0.5601,
+    "health_score": 51.95,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 12,
+    "anomaly_score": 0.5601,
+    "true_label": 0,
+    "inference_time_ms": 25.817,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.505055+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000012-0ca8c0",
+      "system_status": "Critical",
+      "health_score": 51.95,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5601,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.560)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.534313+00:00",
+    "telemetry_id": "TEL-MSL-000013-7d0980",
+    "prediction": 1,
+    "confidence": 0.6227,
+    "health_score": 47.45,
+    "severity": "medium",
+    "generated_alert": {
+      "id": "17201b5f-2544-42cc-85ee-9df2b0444a13",
+      "title": "[Medium] Anomaly detected on spacecraft-msl-node-1 on metric 'telemetry_channel'",
+      "description": "ML model flagged an anomaly with score 0.6227 (severity: medium) on host 'spacecraft-msl-node-1'. Immediate review is recommended.",
+      "severity": "medium",
+      "status": "open",
+      "hostname": "spacecraft-msl-node-1",
+      "metric_name": "telemetry_channel",
+      "anomaly_score": 0.6227,
+      "source": "ml_engine",
+      "acknowledged_by": null,
+      "resolved_by": null,
+      "resolution_note": null,
+      "extra": {
+        "telemetry_id": "TEL-MSL-000013-7d0980",
+        "mission": "MSL",
+        "record_index": 13,
+        "health_score": 47.45
+      },
+      "created_at": "2026-08-07T02:56:17.534202+00:00",
+      "updated_at": "2026-08-07T02:56:17.534202+00:00"
+    },
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 13,
+    "anomaly_score": 0.6227,
+    "true_label": 0,
+    "inference_time_ms": 24.997,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.534283+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000013-7d0980",
+      "system_status": "Critical",
+      "health_score": 47.45,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.6227,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.623)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "TRIGGERED (MEDIUM - telemetry_channel)"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.565415+00:00",
+    "telemetry_id": "TEL-MSL-000014-647c3e",
+    "prediction": 1,
+    "confidence": 0.6133,
+    "health_score": 48.12,
+    "severity": "medium",
+    "generated_alert": {
+      "id": "bccca2db-aad1-49d9-b3ab-9d5e28cdd29b",
+      "title": "[Medium] Anomaly detected on spacecraft-msl-node-1 on metric 'telemetry_channel'",
+      "description": "ML model flagged an anomaly with score 0.6133 (severity: medium) on host 'spacecraft-msl-node-1'. Immediate review is recommended.",
+      "severity": "medium",
+      "status": "open",
+      "hostname": "spacecraft-msl-node-1",
+      "metric_name": "telemetry_channel",
+      "anomaly_score": 0.6133,
+      "source": "ml_engine",
+      "acknowledged_by": null,
+      "resolved_by": null,
+      "resolution_note": null,
+      "extra": {
+        "telemetry_id": "TEL-MSL-000014-647c3e",
+        "mission": "MSL",
+        "record_index": 14,
+        "health_score": 48.12
+      },
+      "created_at": "2026-08-07T02:56:17.565336+00:00",
+      "updated_at": "2026-08-07T02:56:17.565336+00:00"
+    },
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 14,
+    "anomaly_score": 0.6133,
+    "true_label": 0,
+    "inference_time_ms": 26.969,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.565388+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000014-647c3e",
+      "system_status": "Critical",
+      "health_score": 48.12,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.6133,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.613)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "TRIGGERED (MEDIUM - telemetry_channel)"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.596625+00:00",
+    "telemetry_id": "TEL-MSL-000015-f07e0b",
+    "prediction": 1,
+    "confidence": 0.5571,
+    "health_score": 52.17,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 15,
+    "anomaly_score": 0.5571,
+    "true_label": 0,
+    "inference_time_ms": 27.05,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.596599+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000015-f07e0b",
+      "system_status": "Critical",
+      "health_score": 52.17,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5571,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.557)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.627851+00:00",
+    "telemetry_id": "TEL-MSL-000016-d8c622",
+    "prediction": 0,
+    "confidence": 0.5055,
+    "health_score": 56.73,
+    "severity": "low",
+    "generated_alert": null,
+    "recommendation": [],
+    "mission": "MSL",
+    "record_index": 16,
+    "anomaly_score": 0.4945,
+    "true_label": 0,
+    "inference_time_ms": 27.055,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.627821+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000016-d8c622",
+      "system_status": "Warning",
+      "health_score": 56.73,
+      "predicted_fault": "Nominal Operations (No fault detected)",
+      "severity_level": "LOW",
+      "confidence_score": 0.5055,
+      "affected_component": "Payload Instrument Bus",
+      "root_cause": "Subtle telemetry trend variance",
+      "recommended_action": "Inspect abnormal telemetry trend \u2014 Monitor telemetry graphs for escalating variance.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.657381+00:00",
+    "telemetry_id": "TEL-MSL-000017-80b55a",
+    "prediction": 1,
+    "confidence": 0.5714,
+    "health_score": 51.14,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 17,
+    "anomaly_score": 0.5714,
+    "true_label": 0,
+    "inference_time_ms": 25.465,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.657349+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000017-80b55a",
+      "system_status": "Critical",
+      "health_score": 51.14,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5714,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.571)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.731222+00:00",
+    "telemetry_id": "TEL-MSL-000018-2ce5de",
+    "prediction": 1,
+    "confidence": 0.5219,
+    "health_score": 54.73,
+    "severity": "medium",
+    "generated_alert": null,
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 18,
+    "anomaly_score": 0.5219,
+    "true_label": 0,
+    "inference_time_ms": 69.218,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.731182+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000018-2ce5de",
+      "system_status": "Critical",
+      "health_score": 54.73,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.5219,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.522)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "NO_ALERT"
+    }
+  },
+  {
+    "timestamp": "2026-08-07T02:56:17.763087+00:00",
+    "telemetry_id": "TEL-MSL-000019-6d2d4d",
+    "prediction": 1,
+    "confidence": 0.6216,
+    "health_score": 47.53,
+    "severity": "medium",
+    "generated_alert": {
+      "id": "6b11cea4-b977-4603-a388-4049e9c1ee98",
+      "title": "[Medium] Anomaly detected on spacecraft-msl-node-1 on metric 'telemetry_channel'",
+      "description": "ML model flagged an anomaly with score 0.6216 (severity: medium) on host 'spacecraft-msl-node-1'. Immediate review is recommended.",
+      "severity": "medium",
+      "status": "open",
+      "hostname": "spacecraft-msl-node-1",
+      "metric_name": "telemetry_channel",
+      "anomaly_score": 0.6216,
+      "source": "ml_engine",
+      "acknowledged_by": null,
+      "resolved_by": null,
+      "resolution_note": null,
+      "extra": {
+        "telemetry_id": "TEL-MSL-000019-6d2d4d",
+        "mission": "MSL",
+        "record_index": 19,
+        "health_score": 47.53
+      },
+      "created_at": "2026-08-07T02:56:17.762997+00:00",
+      "updated_at": "2026-08-07T02:56:17.762997+00:00"
+    },
+    "recommendation": [
+      {
+        "action": "MONITOR_TRENDS",
+        "priority": "LOW",
+        "description": "Observe telemetry graphs for continuous growth patterns."
+      }
+    ],
+    "mission": "MSL",
+    "record_index": 19,
+    "anomaly_score": 0.6216,
+    "true_label": 0,
+    "inference_time_ms": 27.235,
+    "operational_summary": {
+      "timestamp": "2026-08-07T02:56:17.763055+00:00",
+      "mission": "MSL",
+      "telemetry_id": "TEL-MSL-000019-6d2d4d",
+      "system_status": "Critical",
+      "health_score": 47.53,
+      "predicted_fault": "Anomaly Detected (MEDIUM severity)",
+      "severity_level": "MEDIUM",
+      "confidence_score": 0.6216,
+      "affected_component": "Telemetry Sensor Array",
+      "root_cause": "Telemetry channel signal deviation (Anomaly Score: 0.622)",
+      "recommended_action": "Escalate for manual inspection (Critical) \u2014 Initiate immediate subsystem diagnostic protocol.",
+      "alert_status": "TRIGGERED (MEDIUM - telemetry_channel)"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+    "mission": "MSL",
+    "model": "RandomForest",
+    "accuracy": 0.858836,
+    "precision": 0.395606,
+    "recall": 0.644605,
+    "f1_score": 0.490304,
+    "roc_auc": 0.850841,
+    "confusion_matrix": [
+        [
+            29158,
+            3824
+        ],
+        [
+            1380,
+            2503
+        ]
+    ],
+    "true_negatives": 29158,
+    "false_positives": 3824,
+    "false_negatives": 1380,
+    "true_positives": 2503,
+    "total_test_samples": 36865,
+    "actual_anomalies": 3883,
+    "predicted_anomalies": 6327,
+    "training_time_sec": 0.0,
+    "inference_time_sec": 0.138571,
+    "throughput_samples_per_sec": 266036.7,
+    "classification_report_dict": {
+        "Normal": {
+            "precision": 0.9548104001571812,
+            "recall": 0.8840579710144928,
+            "f1-score": 0.9180730478589421,
+            "support": 32982.0
+        },
+        "Anomaly": {
+            "precision": 0.3956061324482377,
+            "recall": 0.644604687097605,
+            "f1-score": 0.4903036238981391,
+            "support": 3883.0
+        },
+        "accuracy": 0.858836294588363,
+        "macro avg": {
+            "precision": 0.6752082663027095,
+            "recall": 0.764331329056049,
+            "f1-score": 0.7041883358785406,
+            "support": 36865.0
+        },
+        "weighted avg": {
+            "precision": 0.8959092697756859,
+            "recall": 0.858836294588363,
+            "f1-score": 0.8730159836180686,
+            "support": 36865.0
+        }
+    },
+    "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.95      0.88      0.92     32982\n     Anomaly       0.40      0.64      0.49      3883\n\n    accuracy                           0.86     36865\n   macro avg       0.68      0.76      0.70     36865\nweighted avg       0.90      0.86      0.87     36865\n",
+    "hyperparameters": {},
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_msl.pkl"
+}

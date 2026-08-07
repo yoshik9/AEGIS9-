@@ -1,0 +1,392 @@
+{
+    "generated_at": "2026-08-03 15:03:00",
+    "total_models_evaluated": 6,
+    "rankings": [
+        {
+            "mission": "SMAP",
+            "model": "RandomForest",
+            "accuracy": 0.936064,
+            "precision": 0.726923,
+            "recall": 0.801082,
+            "f1_score": 0.762203,
+            "roc_auc": 0.942231,
+            "confusion_matrix": [
+                [
+                    178231,
+                    8230
+                ],
+                [
+                    5440,
+                    21908
+                ]
+            ],
+            "true_negatives": 178231,
+            "false_positives": 8230,
+            "false_negatives": 5440,
+            "true_positives": 21908,
+            "total_test_samples": 213809,
+            "actual_anomalies": 27348,
+            "predicted_anomalies": 30138,
+            "training_time_sec": 0.0,
+            "inference_time_sec": 1.963584,
+            "throughput_samples_per_sec": 108887.1,
+            "classification_report_dict": {
+                "Normal": {
+                    "precision": 0.9703818240223008,
+                    "recall": 0.9558620837601429,
+                    "f1-score": 0.9630672300692725,
+                    "support": 186461.0
+                },
+                "Anomaly": {
+                    "precision": 0.7269228216869069,
+                    "recall": 0.8010823460582127,
+                    "f1-score": 0.762202971158195,
+                    "support": 27348.0
+                },
+                "accuracy": 0.9360644313382505,
+                "macro avg": {
+                    "precision": 0.8486523228546039,
+                    "recall": 0.8784722149091778,
+                    "f1-score": 0.8626351006137338,
+                    "support": 213809.0
+                },
+                "weighted avg": {
+                    "precision": 0.9392413351005605,
+                    "recall": 0.9360644313382505,
+                    "f1-score": 0.9373749731825176,
+                    "support": 213809.0
+                }
+            },
+            "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.97      0.96      0.96    186461\n     Anomaly       0.73      0.80      0.76     27348\n\n    accuracy                           0.94    213809\n   macro avg       0.85      0.88      0.86    213809\nweighted avg       0.94      0.94      0.94    213809\n",
+            "hyperparameters": {},
+            "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_smap.pkl",
+            "composite_score": 0.822715,
+            "rank": 1
+        },
+        {
+            "mission": "SMAP",
+            "model": "XGBoost",
+            "accuracy": 0.867821,
+            "precision": 0.489403,
+            "recall": 0.770916,
+            "f1_score": 0.598719,
+            "roc_auc": 0.909797,
+            "confusion_matrix": [
+                [
+                    164465,
+                    21996
+                ],
+                [
+                    6265,
+                    21083
+                ]
+            ],
+            "true_negatives": 164465,
+            "false_positives": 21996,
+            "false_negatives": 6265,
+            "true_positives": 21083,
+            "total_test_samples": 213809,
+            "actual_anomalies": 27348,
+            "predicted_anomalies": 43079,
+            "training_time_sec": 4.5102,
+            "inference_time_sec": 0.173059,
+            "throughput_samples_per_sec": 1235471.5,
+            "classification_report_dict": {
+                "Normal": {
+                    "precision": 0.9633046330463305,
+                    "recall": 0.8820343128053587,
+                    "f1-score": 0.9208798653941449,
+                    "support": 186461.0
+                },
+                "Anomaly": {
+                    "precision": 0.4894031894890782,
+                    "recall": 0.7709156062600556,
+                    "f1-score": 0.5987192412001079,
+                    "support": 27348.0
+                },
+                "accuracy": 0.867821279740329,
+                "macro avg": {
+                    "precision": 0.7263539112677043,
+                    "recall": 0.8264749595327072,
+                    "f1-score": 0.7597995532971265,
+                    "support": 213809.0
+                },
+                "weighted avg": {
+                    "precision": 0.9026885847115843,
+                    "recall": 0.867821279740329,
+                    "f1-score": 0.8796727658311774,
+                    "support": 213809.0
+                }
+            },
+            "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.96      0.88      0.92    186461\n     Anomaly       0.49      0.77      0.60     27348\n\n    accuracy                           0.87    213809\n   macro avg       0.73      0.83      0.76    213809\nweighted avg       0.90      0.87      0.88    213809\n",
+            "hyperparameters": {
+                "n_estimators": "200",
+                "max_depth": "6",
+                "learning_rate": "0.05",
+                "subsample": "0.8",
+                "colsample_bytree": "0.8",
+                "random_state": "42",
+                "n_jobs": "-1",
+                "eval_metric": "logloss",
+                "use_label_encoder": "False"
+            },
+            "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/xgboost_smap.pkl",
+            "composite_score": 0.751056,
+            "rank": 2
+        },
+        {
+            "mission": "MSL",
+            "model": "RandomForest",
+            "accuracy": 0.858836,
+            "precision": 0.395606,
+            "recall": 0.644605,
+            "f1_score": 0.490304,
+            "roc_auc": 0.850841,
+            "confusion_matrix": [
+                [
+                    29158,
+                    3824
+                ],
+                [
+                    1380,
+                    2503
+                ]
+            ],
+            "true_negatives": 29158,
+            "false_positives": 3824,
+            "false_negatives": 1380,
+            "true_positives": 2503,
+            "total_test_samples": 36865,
+            "actual_anomalies": 3883,
+            "predicted_anomalies": 6327,
+            "training_time_sec": 0.0,
+            "inference_time_sec": 0.138571,
+            "throughput_samples_per_sec": 266036.7,
+            "classification_report_dict": {
+                "Normal": {
+                    "precision": 0.9548104001571812,
+                    "recall": 0.8840579710144928,
+                    "f1-score": 0.9180730478589421,
+                    "support": 32982.0
+                },
+                "Anomaly": {
+                    "precision": 0.3956061324482377,
+                    "recall": 0.644604687097605,
+                    "f1-score": 0.4903036238981391,
+                    "support": 3883.0
+                },
+                "accuracy": 0.858836294588363,
+                "macro avg": {
+                    "precision": 0.6752082663027095,
+                    "recall": 0.764331329056049,
+                    "f1-score": 0.7041883358785406,
+                    "support": 36865.0
+                },
+                "weighted avg": {
+                    "precision": 0.8959092697756859,
+                    "recall": 0.858836294588363,
+                    "f1-score": 0.8730159836180686,
+                    "support": 36865.0
+                }
+            },
+            "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.95      0.88      0.92     32982\n     Anomaly       0.40      0.64      0.49      3883\n\n    accuracy                           0.86     36865\n   macro avg       0.68      0.76      0.70     36865\nweighted avg       0.90      0.86      0.87     36865\n",
+            "hyperparameters": {},
+            "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_msl.pkl",
+            "composite_score": 0.652684,
+            "rank": 3
+        },
+        {
+            "mission": "MSL",
+            "model": "XGBoost",
+            "accuracy": 0.796311,
+            "precision": 0.297837,
+            "recall": 0.68787,
+            "f1_score": 0.415687,
+            "roc_auc": 0.823207,
+            "confusion_matrix": [
+                [
+                    26685,
+                    6297
+                ],
+                [
+                    1212,
+                    2671
+                ]
+            ],
+            "true_negatives": 26685,
+            "false_positives": 6297,
+            "false_negatives": 1212,
+            "true_positives": 2671,
+            "total_test_samples": 36865,
+            "actual_anomalies": 3883,
+            "predicted_anomalies": 8968,
+            "training_time_sec": 0.2927,
+            "inference_time_sec": 0.024382,
+            "throughput_samples_per_sec": 1511968.3,
+            "classification_report_dict": {
+                "Normal": {
+                    "precision": 0.9565544682223895,
+                    "recall": 0.8090776787338548,
+                    "f1-score": 0.8766569753116839,
+                    "support": 32982.0
+                },
+                "Anomaly": {
+                    "precision": 0.29783675289919714,
+                    "recall": 0.68787020345094,
+                    "f1-score": 0.4156874951365652,
+                    "support": 3883.0
+                },
+                "accuracy": 0.7963108639631087,
+                "macro avg": {
+                    "precision": 0.6271956105607933,
+                    "recall": 0.7484739410923974,
+                    "f1-score": 0.6461722352241246,
+                    "support": 36865.0
+                },
+                "weighted avg": {
+                    "precision": 0.8871715606243981,
+                    "recall": 0.7963108639631087,
+                    "f1-score": 0.8281029405491723,
+                    "support": 36865.0
+                }
+            },
+            "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.96      0.81      0.88     32982\n     Anomaly       0.30      0.69      0.42      3883\n\n    accuracy                           0.80     36865\n   macro avg       0.63      0.75      0.65     36865\nweighted avg       0.89      0.80      0.83     36865\n",
+            "hyperparameters": {
+                "n_estimators": "200",
+                "max_depth": "6",
+                "learning_rate": "0.05",
+                "subsample": "0.8",
+                "colsample_bytree": "0.8",
+                "random_state": "42",
+                "n_jobs": "-1",
+                "eval_metric": "logloss",
+                "use_label_encoder": "False"
+            },
+            "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/xgboost_msl.pkl",
+            "composite_score": 0.630435,
+            "rank": 4
+        },
+        {
+            "mission": "MSL",
+            "model": "IsolationForest",
+            "accuracy": 0.861384,
+            "precision": 0.134604,
+            "recall": 0.058202,
+            "f1_score": 0.081266,
+            "roc_auc": 0.607687,
+            "confusion_matrix": [
+                [
+                    63057,
+                    2906
+                ],
+                [
+                    7314,
+                    452
+                ]
+            ],
+            "true_negatives": 63057,
+            "false_positives": 2906,
+            "false_negatives": 7314,
+            "true_positives": 452,
+            "total_test_samples": 73729,
+            "actual_anomalies": 7766,
+            "predicted_anomalies": 3358,
+            "training_time_sec": 0.0,
+            "inference_time_sec": 0.276114,
+            "throughput_samples_per_sec": 267023.8,
+            "classification_report_dict": {
+                "Normal": {
+                    "precision": 0.8960651404697958,
+                    "recall": 0.9559449994693995,
+                    "f1-score": 0.9250370413836607,
+                    "support": 65963.0
+                },
+                "Anomaly": {
+                    "precision": 0.1346039309112567,
+                    "recall": 0.0582024208086531,
+                    "f1-score": 0.08126573175116865,
+                    "support": 7766.0
+                },
+                "accuracy": 0.8613842585685415,
+                "macro avg": {
+                    "precision": 0.5153345356905262,
+                    "recall": 0.5070737101390262,
+                    "f1-score": 0.5031513865674146,
+                    "support": 73729.0
+                },
+                "weighted avg": {
+                    "precision": 0.8158591461740422,
+                    "recall": 0.8613842585685415,
+                    "f1-score": 0.8361611853350783,
+                    "support": 73729.0
+                }
+            },
+            "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.90      0.96      0.93     65963\n     Anomaly       0.13      0.06      0.08      7766\n\n    accuracy                           0.86     73729\n   macro avg       0.52      0.51      0.50     73729\nweighted avg       0.82      0.86      0.84     73729\n",
+            "hyperparameters": {},
+            "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/isolation_forest_msl.pkl",
+            "composite_score": 0.290574,
+            "rank": 5
+        },
+        {
+            "mission": "SMAP",
+            "model": "IsolationForest",
+            "accuracy": 0.75808,
+            "precision": 0.079781,
+            "recall": 0.084613,
+            "f1_score": 0.082126,
+            "roc_auc": 0.451625,
+            "confusion_matrix": [
+                [
+                    319540,
+                    53381
+                ],
+                [
+                    50068,
+                    4628
+                ]
+            ],
+            "true_negatives": 319540,
+            "false_positives": 53381,
+            "false_negatives": 50068,
+            "true_positives": 4628,
+            "total_test_samples": 427617,
+            "actual_anomalies": 54696,
+            "predicted_anomalies": 58009,
+            "training_time_sec": 0.0,
+            "inference_time_sec": 6.522216,
+            "throughput_samples_per_sec": 65563.1,
+            "classification_report_dict": {
+                "Normal": {
+                    "precision": 0.8645375641219887,
+                    "recall": 0.8568570823311104,
+                    "f1-score": 0.8606801889219141,
+                    "support": 372921.0
+                },
+                "Anomaly": {
+                    "precision": 0.07978072368080814,
+                    "recall": 0.08461313441567939,
+                    "f1-score": 0.08212590390843352,
+                    "support": 54696.0
+                },
+                "accuracy": 0.7580802447049579,
+                "macro avg": {
+                    "precision": 0.4721591439013984,
+                    "recall": 0.4707351083733949,
+                    "f1-score": 0.47140304641517383,
+                    "support": 427617.0
+                },
+                "weighted avg": {
+                    "precision": 0.7641602167649594,
+                    "recall": 0.7580802447049579,
+                    "f1-score": 0.761096203315408,
+                    "support": 427617.0
+                }
+            },
+            "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.86      0.86      0.86    372921\n     Anomaly       0.08      0.08      0.08     54696\n\n    accuracy                           0.76    427617\n   macro avg       0.47      0.47      0.47    427617\nweighted avg       0.76      0.76      0.76    427617\n",
+            "hyperparameters": {},
+            "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/isolation_forest_smap.pkl",
+            "composite_score": 0.247063,
+            "rank": 6
+        }
+    ]
+}

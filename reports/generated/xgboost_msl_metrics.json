@@ -1,0 +1,41 @@
+{
+    "mission": "MSL",
+    "model": "XGBoost",
+    "accuracy": 0.793164,
+    "precision": 0.292552,
+    "recall": 0.679399,
+    "f1_score": 0.408991,
+    "roc_auc": 0.81756,
+    "confusion_matrix": [
+        [
+            15961,
+            3828
+        ],
+        [
+            747,
+            1583
+        ]
+    ],
+    "true_negatives": 15961,
+    "false_positives": 3828,
+    "false_negatives": 747,
+    "true_positives": 1583,
+    "total_test_samples": 22119,
+    "actual_anomalies": 2330,
+    "predicted_anomalies": 5411,
+    "training_time_sec": 0.2927,
+    "inference_time_sec": 0.013239,
+    "throughput_samples_per_sec": 1670687.7,
+    "hyperparameters": {
+        "n_estimators": "200",
+        "max_depth": "6",
+        "learning_rate": "0.05",
+        "subsample": "0.8",
+        "colsample_bytree": "0.8",
+        "random_state": "42",
+        "n_jobs": "-1",
+        "eval_metric": "logloss",
+        "use_label_encoder": "False"
+    },
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/xgboost_msl.pkl"
+}

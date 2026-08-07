@@ -1,0 +1,92 @@
+{
+    "MSL": {
+        "mission": "MSL",
+        "model": "RandomForest",
+        "accuracy": 0.843031,
+        "precision": 0.350131,
+        "recall": 0.572532,
+        "f1_score": 0.434528,
+        "roc_auc": 0.798285,
+        "confusion_matrix": [
+            [
+                17313,
+                2476
+            ],
+            [
+                996,
+                1334
+            ]
+        ],
+        "true_negatives": 17313,
+        "false_positives": 2476,
+        "false_negatives": 996,
+        "true_positives": 1334,
+        "total_test_samples": 22119,
+        "actual_anomalies": 2330,
+        "predicted_anomalies": 3810,
+        "training_time_sec": 0.6782,
+        "inference_time_sec": 0.07924,
+        "throughput_samples_per_sec": 279138.9,
+        "hyperparameters": {
+            "n_estimators": "200",
+            "max_depth": "None",
+            "min_samples_split": "5",
+            "min_samples_leaf": "2",
+            "max_features": "sqrt",
+            "class_weight": "balanced",
+            "random_state": "42",
+            "n_jobs": "-1",
+            "verbose": "0"
+        },
+        "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_msl.pkl",
+        "metrics_path": "/Users/besthanaveen/AEGIS-Yos/reports/generated/random_forest_msl_metrics.json",
+        "confusion_matrix_plot": "/Users/besthanaveen/AEGIS-Yos/reports/generated/figures/random_forest_msl_confusion_matrix.png",
+        "feature_importance_plot": "/Users/besthanaveen/AEGIS-Yos/reports/generated/figures/random_forest_msl_feature_importance.png",
+        "anomaly_visualization_plot": "/Users/besthanaveen/AEGIS-Yos/reports/generated/figures/random_forest_msl_anomaly_visualization.png"
+    },
+    "SMAP": {
+        "mission": "SMAP",
+        "model": "RandomForest",
+        "accuracy": 0.923764,
+        "precision": 0.688914,
+        "recall": 0.736608,
+        "f1_score": 0.711963,
+        "roc_auc": 0.916971,
+        "confusion_matrix": [
+            [
+                106419,
+                5458
+            ],
+            [
+                4322,
+                12087
+            ]
+        ],
+        "true_negatives": 106419,
+        "false_positives": 5458,
+        "false_negatives": 4322,
+        "true_positives": 12087,
+        "total_test_samples": 128286,
+        "actual_anomalies": 16409,
+        "predicted_anomalies": 17545,
+        "training_time_sec": 26.2337,
+        "inference_time_sec": 1.067458,
+        "throughput_samples_per_sec": 120179.0,
+        "hyperparameters": {
+            "n_estimators": "200",
+            "max_depth": "None",
+            "min_samples_split": "5",
+            "min_samples_leaf": "2",
+            "max_features": "sqrt",
+            "class_weight": "balanced",
+            "random_state": "42",
+            "n_jobs": "-1",
+            "verbose": "0"
+        },
+        "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_smap.pkl",
+        "metrics_path": "/Users/besthanaveen/AEGIS-Yos/reports/generated/random_forest_smap_metrics.json",
+        "confusion_matrix_plot": "/Users/besthanaveen/AEGIS-Yos/reports/generated/figures/random_forest_smap_confusion_matrix.png",
+        "feature_importance_plot": "/Users/besthanaveen/AEGIS-Yos/reports/generated/figures/random_forest_smap_feature_importance.png",
+        "anomaly_visualization_plot": "/Users/besthanaveen/AEGIS-Yos/reports/generated/figures/random_forest_smap_anomaly_visualization.png"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "mission": "MSL",
+    "model": "IsolationForest",
+    "precision": 0.134604,
+    "recall": 0.058202,
+    "f1_score": 0.081266,
+    "roc_auc": 0.607687,
+    "confusion_matrix": [
+        [
+            63057,
+            2906
+        ],
+        [
+            7314,
+            452
+        ]
+    ],
+    "true_negatives": 63057,
+    "false_positives": 2906,
+    "false_negatives": 7314,
+    "true_positives": 452,
+    "total_test_samples": 73729,
+    "actual_anomalies": 7766,
+    "predicted_anomalies": 3358,
+    "training_time_sec": 0.1507,
+    "inference_time_sec": 0.273853,
+    "throughput_samples_per_sec": 269228.4,
+    "hyperparameters": {
+        "n_estimators": "200",
+        "contamination": "auto",
+        "max_samples": "auto",
+        "max_features": "1.0",
+        "bootstrap": "False",
+        "random_state": "42",
+        "n_jobs": "-1",
+        "verbose": "0"
+    },
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/isolation_forest_msl.pkl"
+}

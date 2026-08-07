@@ -1,0 +1,2 @@
+# Placeholder for serialized model files (.pkl, .json, .xgb).
+# Trained Isolation Forest, XGBoost, and standard scaler assets will be stored here.

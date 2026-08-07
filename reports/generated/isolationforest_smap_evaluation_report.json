@@ -1,0 +1,59 @@
+{
+    "mission": "SMAP",
+    "model": "IsolationForest",
+    "accuracy": 0.75808,
+    "precision": 0.079781,
+    "recall": 0.084613,
+    "f1_score": 0.082126,
+    "roc_auc": 0.451625,
+    "confusion_matrix": [
+        [
+            319540,
+            53381
+        ],
+        [
+            50068,
+            4628
+        ]
+    ],
+    "true_negatives": 319540,
+    "false_positives": 53381,
+    "false_negatives": 50068,
+    "true_positives": 4628,
+    "total_test_samples": 427617,
+    "actual_anomalies": 54696,
+    "predicted_anomalies": 58009,
+    "training_time_sec": 0.0,
+    "inference_time_sec": 6.522216,
+    "throughput_samples_per_sec": 65563.1,
+    "classification_report_dict": {
+        "Normal": {
+            "precision": 0.8645375641219887,
+            "recall": 0.8568570823311104,
+            "f1-score": 0.8606801889219141,
+            "support": 372921.0
+        },
+        "Anomaly": {
+            "precision": 0.07978072368080814,
+            "recall": 0.08461313441567939,
+            "f1-score": 0.08212590390843352,
+            "support": 54696.0
+        },
+        "accuracy": 0.7580802447049579,
+        "macro avg": {
+            "precision": 0.4721591439013984,
+            "recall": 0.4707351083733949,
+            "f1-score": 0.47140304641517383,
+            "support": 427617.0
+        },
+        "weighted avg": {
+            "precision": 0.7641602167649594,
+            "recall": 0.7580802447049579,
+            "f1-score": 0.761096203315408,
+            "support": 427617.0
+        }
+    },
+    "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.86      0.86      0.86    372921\n     Anomaly       0.08      0.08      0.08     54696\n\n    accuracy                           0.76    427617\n   macro avg       0.47      0.47      0.47    427617\nweighted avg       0.76      0.76      0.76    427617\n",
+    "hyperparameters": {},
+    "model_path": "/Users/besthanaveen/AEGIS-Yos/saved_models/isolation_forest_smap.pkl"
+}
