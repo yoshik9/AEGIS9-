@@ -1,9 +1,11 @@
-# AEGIS Canonical Telemetry Schema
-===================================
+# AEGIS Canonical Telemetry Schema Specification
+===================================================
 
-The shared dictionary contract representing observability data schemas, guaranteeing type synchronization from python telemetry collectors down to frontend React representations.
+The canonical JSON dictionary contract representing observability data schemas, guaranteeing type synchronization from collector daemons through backend Pydantic validation down to frontend React representations.
 
-## Schema Specification (JSON-Schema format definition)
+---
+
+## Single Telemetry Payload (`TelemetryPayload`)
 
 ```json
 {
@@ -61,5 +63,24 @@ The shared dictionary contract representing observability data schemas, guarante
     }
   },
   "required": ["hostname", "collected_at", "cpu", "memory", "disk", "network", "processes"]
+}
+```
+
+---
+
+## Batch Ingest Payload (`TelemetryBatchPayload`)
+
+```json
+{
+  "title": "TelemetryBatchPayload",
+  "type": "object",
+  "properties": {
+    "batch_id": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": { "$ref": "#/properties/TelemetryPayload" }
+    }
+  },
+  "required": ["items"]
 }
 ```

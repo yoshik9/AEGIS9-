@@ -1,0 +1,45 @@
+# Environments and Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Git & Local Caches
+.git/
+.gitignore
+
+# Large datasets & raw data
+datasets/raw/
+datasets/processed/*.npz
+!datasets/processed/*_processed.npz
+
+# Logs & Temp
+*.log
+tmp/
+scratch/

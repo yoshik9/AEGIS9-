@@ -101,7 +101,7 @@ class NASATelemetryCollector(BaseCollector):
         for _ in range(limit):
             yield self.collect()
 
-    def reset() -> None:
+    def reset(self) -> None:
         """Reset stream index to start of dataset."""
         self._current_index = 0
 

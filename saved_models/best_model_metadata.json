@@ -10,6 +10,6 @@
     "roc_auc": 0.942231,
     "inference_time_sec": 1.963584,
     "throughput_samples_per_sec": 108887.1,
-    "source_model_file": "/Users/besthanaveen/AEGIS-Yos/saved_models/random_forest_smap.pkl",
-    "best_model_file": "/Users/besthanaveen/AEGIS-Yos/saved_models/best_model.pkl"
+    "source_model_file": "saved_models/random_forest_smap.pkl",
+    "best_model_file": "saved_models/best_model.pkl"
 }

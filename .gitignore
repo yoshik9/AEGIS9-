@@ -69,13 +69,15 @@ Thumbs.db
 # Large dataset binaries (>100MB GitHub limit)
 datasets/processed/*_engineered.npz
 
-# Uncompressed >100MB raw model files (use .pkl.gz versions instead)
-saved_models/best_model.pkl
-saved_models/random_forest_smap.pkl
-
+# Model binaries tracking rules
 !saved_models/*.pkl
 !saved_models/*.pkl.gz
 !saved_models/.gitkeep
 !datasets/**/.gitkeep
 !datasets/processed/*_processed.npz
+
+# Uncompressed >100MB raw model files (use .pkl.gz versions or regenerate via run_pipeline.py)
+saved_models/best_model.pkl
+saved_models/random_forest_smap.pkl
+
 
